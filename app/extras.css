@@ -1,0 +1,47 @@
+.removed-paths {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  overflow: auto;
+  padding: 6px 12px;
+  color: var(--red);
+  font-size: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.removed-paths code {
+  padding: 2px 5px;
+  background: #ff7d7d12;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.user-message {
+  width: fit-content;
+  max-width: 80%;
+  margin: 0 0 22px auto;
+  padding: 10px 14px;
+  border: 1px solid #33404c;
+  border-radius: 10px 10px 2px 10px;
+  background: #1b232c;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.target-selected {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+  background-color: #79a9ff16;
+}
+.trace-row.type-TOOL_RESULT {
+  padding-left: 26px;
+}
+.trace-row.type-TOOL_RESULT::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: -1px;
+  width: 10px;
+  height: 18px;
+  border-left: 1px solid var(--amber);
+  border-bottom: 1px solid var(--amber);
+}
